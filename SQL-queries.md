@@ -29,10 +29,10 @@
 11. Return show from a specific genre :  
 `SELECT s.Name,s.Seasons,s.Description,g.Genre,s.Country,s.Runtime,s.Release_Year,r.IMDB_score,r.IMDB_votes,r.TMDB_popularity,r.TMDB_score , r.CineTech_Rating FROM Shows s JOIN Rating r on s.RatingID = r.Rating_ID JOIN Genre g ON s.Genre_ID = g.Genre_ID WHERE g.Genre = 'action' `  
 
-12.Rating for a specific film with avg of the cineTech ratings should work the same way //CAN OUTPUT MORE ABOUT THE FILM AS "f.description" etc :  
+12. Rating for a specific film with avg of the cineTech ratings should work the same way //CAN OUTPUT MORE ABOUT THE FILM AS "f.description" etc :  
 `SELECT f.Title, r.IMDB_score, r.IMDB_votes, r.TMDB_popularity, r.TMDB_score, r.CineTech_Rating,(SELECT AVG(CineTech_Rating) FROM Rating WHERE Rating_ID = f.Rating_ID) AS CineTech_R FROM Films f JOIN Rating r ON f.Rating_ID = r.Rating_ID WHERE f.Films_ID = 1 `  
 
-13.Rating for a specific show with avg of the cineTech ratings should work the same way  //CAN OUTPUT MORE ABOUT THE SHOW AS "s.Country" etc :  
+13. Rating for a specific show with avg of the cineTech ratings should work the same way  //CAN OUTPUT MORE ABOUT THE SHOW AS "s.Country" etc :  
 `SELECT s.Name,s.Seasons,s.Description, r.IMDB_score, r.IMDB_votes, r.TMDB_popularity, r.TMDB_score, r.CineTech_Rating,(SELECT AVG(CineTech_Rating) FROM Rating WHERE Rating_ID = s.RatingID) AS CineTech_R FROM Shows s JOIN Rating r ON s.RatingID = r.Rating_ID WHERE s.Show_id = 1 `  
 
 14. Check watchlist of a user:  
