@@ -44,8 +44,8 @@
 16. Get what movie(s) or film(s) a director is linked to :  
 `SELECT d.Dir_Name, f.Title , f.Description , f.Release_Year ,s.Name,s.Description,s.Release_Year FROM Director d JOIN Films f ON f.Films_ID = d.Films_ID JOIN Shows s ON s.Show_id = d.Shows_ID WHERE Dir_ID = 1`
 
-17. Insert CineTech_Ratings:  
-`Rating AS r JOIN f.Rating_ID, (cr.Rating) AS avg_rating FROM CineTech_Film_Rating AS cr JOIN Films AS f ON cr.Films_ID = f.Films_ID GROUP BY f.Rating_ID ) AS subquery ON r.Rating_ID = subquery.Rating_ID r.CineTech_Rating = subquery.avg_rating`
+17. Insert CineTech_Rating show:  
+`UPDATE Rating AS r JOIN f.Rating_ID, (cr.Rating) AS avg_rating FROM CineTech_Film_Rating AS cr JOIN Films AS f ON cr.Films_ID = f.Films_ID GROUP BY f.Rating_ID ) AS subquery ON r.Rating_ID = subquery.Rating_ID r.CineTech_Rating = subquery.avg_rating`
 
 18. Insert CineTech_Rating show:  
 `UPDATE Rating AS r JOIN ( SELECT s.RatingID, AVG(cr.Rating) AS avg_rating FROM CineTech_Show_Rating AS cr JOIN Shows AS s ON cr.Show_ID = s.Show_id GROUP BY s.RatingID) AS subquery ON r.Rating_ID = subquery.RatingID SET r.CineTech_Rating subquery.avg_rating`
