@@ -55,4 +55,11 @@
      "id": 12
     }
 
+## Delete movie/show
+    {
+     "type": "Remove",
+     "item": "movie",
+     "title": "Movie Title"
+    }
+
 # Respond body
