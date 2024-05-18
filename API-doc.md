@@ -11,15 +11,16 @@
 * Get popular series/movies
 
 # Request body
-## Register 
-    {  
-     "type": "Register",  
-     "name": "John",  
-     "surname": "Doe",  
-     "email": "john.doe@example.com",  
-     "password": "securepassword",  
-     "username": "johndoe"  
+## Register   
+    {
+     "type": "Register",
+     "name": "Bruce",
+     "surname": "Wayne",
+     "email": "maybeBats@cinetech.com",
+     "password": "Batman120%",
+     "admin": "true"
     }
+    
 ## Login
     {
      "type": "Login",
