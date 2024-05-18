@@ -11,6 +11,48 @@
 * Get popular series/movies
 
 # Request body
+## Register 
+    {  
+     "type": "Register",  
+     "name": "John",  
+     "surname": "Doe",  
+     "email": "john.doe@example.com",  
+     "password": "securepassword",  
+     "username": "johndoe"  
+    }
+## Login
+    {
+     "type": "Login",
+     "email": "john.doe@example.com",
+     "password": "securepassword"
+    }
+## Get all movies
+    {
+     "type": "GetAllMovies",
+     "limit": 10,
+     "sort": "release_date",
+     "order": "DESC",
+     "search": {
+       "genre": "Action",
+       "language": ["English"],
+       "production_country": "USA"
+      },
+    "return": ["title", "genre", "release_date", "rating"]
+    }
 
+## Rate movie
+    {
+     "type": "AddRating",
+     "filmID": 12,
+     "rating": 5
+    }
+
+## Share film
+    {
+     "type": "ShareFilm",
+     "apikey": "your_api_key",
+     "username": "friend_username",
+     "id": 12
+    }
 
 # Respond body
