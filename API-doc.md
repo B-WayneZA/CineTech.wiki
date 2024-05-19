@@ -16,6 +16,7 @@
      "type": "Register",
      "name": "Bruce",
      "surname": "Wayne",
+     "username": "Batman",
      "email": "maybeBats@cinetech.com",
      "password": "Batman120%",
      "admin": "true"
