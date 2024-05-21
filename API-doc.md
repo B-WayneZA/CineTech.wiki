@@ -92,7 +92,7 @@
       "VideoURL": "http://example.com/inception/trailer.mp4",
       "ScreenURL": "http://example.com/inception/screenshot.jpg"
     }
-   {
+    {
       "type": "AddSeries",
       "title": "Breaking Bad",
       "genreID": 1,
