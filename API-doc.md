@@ -45,7 +45,8 @@
 ## Rate movie
     {
      "type": "AddRating",
-     "filmID": 12,
+     "item: "movie",
+     "ID": 12,
      "rating": 5
     }
 
