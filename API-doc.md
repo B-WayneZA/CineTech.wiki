@@ -72,4 +72,43 @@
      "add": "true",
      "film_id": "5"
     }
+
+## Add movies
+    {
+      "type": "AddMovies",
+      "title": "Inception",
+      "genreID": 1,
+      "ratingArr": {
+        "IMDB_score": 8.8,
+        "IMDB_votes": 2000000,
+        "TMDB_popularity": 83.45,
+        "TMDB_score": 8.0
+      },
+      "country": "US",
+      "description": "A thief who steals corporate secrets through the use of dream-sharing technology...",
+      "runtime": 148,
+      "year": 2010,
+      "PostURL": "http://example.com/inception/poster.jpg",
+      "VideoURL": "http://example.com/inception/trailer.mp4",
+      "ScreenURL": "http://example.com/inception/screenshot.jpg"
+    }
+   {
+      "type": "AddSeries",
+      "title": "Breaking Bad",
+      "genreID": 1,
+      "ratingArr": {
+        "IMDB_score": 9.5,
+        "IMDB_votes": 1500000,
+        "TMDB_popularity": 90.12,
+        "TMDB_score": 9.2
+      },
+      "country": "US",
+      "description": "A high school chemistry teacher turned methamphetamine producer...",
+      "runtime": 47,
+       "year": 2008,
+      "seasons": 5,
+      "PostURL": "http://example.com/breakingbad/poster.jpg",
+      "VideoURL": "http://example.com/breakingbad/trailer.mp4",
+      "ScreenURL": "http://example.com/breakingbad/screenshot.jpg"
+     }
 # Respond body
