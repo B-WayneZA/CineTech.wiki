@@ -65,4 +65,11 @@
      "title": "Movie Title"
     }
 
+## Favourite
+    {
+     "type": "Favourite",
+     "apikey": "1f9a0f9ee7d1984ecda1a68aeec0d2fa",
+     "add": "true",
+     "film_id": "5"
+    }
 # Respond body
