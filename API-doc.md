@@ -113,11 +113,11 @@
      }
 # Respond body
 ## Get Shared
-{
-    "status": "success",
-    "timestamp": 1716382985,
-    "data": [
-        {
+    {
+      "status": "success",
+      "timestamp": 1716382985,
+      "data": [
+          {
             "title": "Rocky II",
             "genre": "superhero",
             "rating": 3,
@@ -125,6 +125,6 @@
             "release_year": 0,
             "sender_username": "BlueRedGirl",
             "type": "movie"
-        }
-    ]
-}
+          }
+      ]
+    }
