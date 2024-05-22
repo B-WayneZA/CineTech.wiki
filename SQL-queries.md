@@ -1,3 +1,4 @@
+## Queries used for the functionality of the API:
 1. Return all genres assoociated to a certain movie:  
 `SELECT f.Title, g.Genre FROM Film_genre AS fg JOIN Genre AS g ON fg.Genre_id = g.Genre_ID JOIN Films AS f ON fg.Film_id = f.Films_id WHERE fg.Film_id = 1`
 2. Return all genres associated to a certain serie:  
