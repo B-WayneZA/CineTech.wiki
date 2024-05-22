@@ -112,3 +112,19 @@
       "ScreenURL": "http://example.com/breakingbad/screenshot.jpg"
      }
 # Respond body
+## Get Shared
+{
+    "status": "success",
+    "timestamp": 1716382985,
+    "data": [
+        {
+            "title": "Rocky II",
+            "genre": "superhero",
+            "rating": 3,
+            "poster_url": "",
+            "release_year": 0,
+            "sender_username": "BlueRedGirl",
+            "type": "movie"
+        }
+    ]
+}
