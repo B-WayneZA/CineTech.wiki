@@ -111,6 +111,14 @@
       "VideoURL": "http://example.com/breakingbad/trailer.mp4",
       "ScreenURL": "http://example.com/breakingbad/screenshot.jpg"
      }
+
+## Edits
+    {
+      "type": "EditMovie",
+      "Films_ID": 4041,
+      "country": "SA"
+    }
+
 # Respond body
 ## Get Shared
     {
