@@ -32,14 +32,12 @@
     {
      "type": "GetAllMovies",
      "limit": 10,
-     "sort": "release_date",
+     "sort": "release_Year",
      "order": "DESC",
      "search": {
        "genre": "Action",
-       "language": ["English"],
-       "production_country": "USA"
       },
-    "return": ["title", "genre", "release_date", "rating"]
+    "return": "all"
     }
 
 ## Rate movie
