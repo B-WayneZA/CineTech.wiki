@@ -22,11 +22,19 @@
      "admin": "true"
     }
     
-## Login
+## Login for admin
     {
      "type": "Login",
      "email": "john.doe@example.com",
      "password": "securepassword"
+     "admin":"true"
+    }
+## Login for user
+    {
+     "type": "Login",
+     "email": "john.doe@example.com",
+     "password": "securepassword"
+     "admin":"false"
     }
 ## Get all movies
     {
@@ -37,6 +45,7 @@
       },
     "return": "all"
     }
+## Get all Shows/Series
     {
      "type": "GetAllSeries",
       "limit": 100,
