@@ -32,14 +32,17 @@
     {
      "type": "GetAllMovies",
      "limit": 10,
-     "sort": "release_Year",
-     "order": "DESC",
      "search": {
        "genre": "Action",
       },
     "return": "all"
     }
+    {
+     "type": "GetAllSeries",
+      "limit": 100,
 
+      "return": "all"
+    }
 ## Rate movie
     {
      "type": "AddRating",
@@ -134,3 +137,24 @@
           }
       ]
     }
+
+## Get Shows
+    {
+    "status": "success",
+    "timestamp": 1716654740,
+    "data": [
+        {
+            "Name": "Heartland",
+            "Seasons": 15,
+            "Genre": "action",
+            "IMDB_score": "6.5",
+            "IMDB_votes": 259,
+            "TMDB_popularity": "1.48",
+            "TMDB_score": "5.3",
+            "CineTech_Rating": null,
+            "Country": "CA",
+            "Description": "Life is hard on the Flemings' ranch in the Alberta foothills where abused or neglected horses find refuge with a 
+             kind, hard-working family. Debts abound and the bank is about to foreclose. Can they keep the ranch running?",
+            "Runtime": 42,
+            "Release_Year": 2007
+         },
