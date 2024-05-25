@@ -40,7 +40,9 @@
     {
      "type": "GetAllSeries",
       "limit": 100,
-
+       "search" : {
+        "year": "2002"
+         },
       "return": "all"
     }
 ## Rate movie
