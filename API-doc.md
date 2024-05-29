@@ -171,6 +171,7 @@
          },
 
 ## Get all favourites 
+#
 response body :
 {
     "status": "success",
